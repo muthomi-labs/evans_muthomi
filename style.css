@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d5d1d1;
+}
+
+h1 {
+    background-color: #0e0909;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0 10px;
+    padding: 0;
+    justify-content: center;
+}
+nav ul li {
+    display: inline;
+    margin: 0 100px;
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #0e0909;
+    font-size: 1.2rem;
+}
+
+section {
+    padding: 2rem;
+   
+}
+
+.projects {
+    border: 1px solid #848383;
+    padding: 1rem;
+    margin: 1rem 0;
+    background-color: #fafafa;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #0e0909;
+    color: white;
+    text-decoration: none;
+}
